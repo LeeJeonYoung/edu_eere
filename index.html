@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<title>인권프로젝트) 장애인 인권 — 패들렛 업로드용</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    font-family: 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif;
+    background: #f4f6fa;
+    color: #222;
+    margin: 0;
+    padding: 32px 16px;
+    line-height: 1.6;
+  }
+  .container { max-width: 1200px; margin: 0 auto; }
+  header {
+    text-align: center;
+    margin-bottom: 32px;
+    padding: 24px;
+    background: linear-gradient(135deg, #6a82fb 0%, #fc5c7d 100%);
+    color: white;
+    border-radius: 16px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  }
+  header h1 { margin: 0 0 8px; font-size: 28px; }
+  header p { margin: 0; opacity: 0.95; font-size: 15px; }
+
+  .column {
+    margin-bottom: 40px;
+    background: white;
+    border-radius: 14px;
+    padding: 24px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.05);
+  }
+  .column h2 {
+    margin: 0 0 20px;
+    padding: 12px 16px;
+    background: #eef2ff;
+    border-left: 6px solid #6a82fb;
+    border-radius: 8px;
+    color: #2c3a8a;
+    font-size: 20px;
+  }
+
+  .card {
+    border: 1px solid #e3e6ef;
+    border-radius: 12px;
+    margin-bottom: 16px;
+    padding: 18px 20px;
+    background: #fafbff;
+    transition: transform 0.15s, box-shadow 0.15s;
+  }
+  .card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(106,130,251,0.15);
+  }
+  .card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .card-id {
+    display: inline-block;
+    background: #6a82fb;
+    color: white;
+    font-size: 12px;
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-weight: 600;
+  }
+  .card-title {
+    font-size: 17px;
+    font-weight: 700;
+    margin: 4px 0 12px;
+    color: #1a1a2e;
+  }
+  .card-row {
+    display: flex;
+    align-items: flex-start;
+    margin: 8px 0;
+    gap: 10px;
+  }
+  .card-label {
+    flex-shrink: 0;
+    width: 60px;
+    font-size: 12px;
+    font-weight: 700;
+    color: #6a82fb;
+    padding-top: 2px;
+  }
+  .card-value {
+    flex: 1;
+    word-break: break-all;
+  }
+  .card-value a {
+    color: #3b5bdb;
+    text-decoration: none;
+    border-bottom: 1px dotted #3b5bdb;
+  }
+  .card-value a:hover { color: #fc5c7d; border-bottom-color: #fc5c7d; }
+  .card-desc {
+    background: white;
+    border: 1px dashed #ccd2e3;
+    padding: 10px 12px;
+    border-radius: 8px;
+    font-size: 14px;
+    color: #444;
+    line-height: 1.7;
+  }
+  .copy-btn {
+    background: #fff;
+    border: 1px solid #6a82fb;
+    color: #6a82fb;
+    font-size: 11px;
+    padding: 4px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.15s;
+  }
+  .copy-btn:hover {
+    background: #6a82fb;
+    color: white;
+  }
+  .copy-btn.copied {
+    background: #14b8a6;
+    border-color: #14b8a6;
+    color: white;
+  }
+
+  .guide, .checklist, .notice {
+    margin-top: 24px;
+    padding: 20px;
+    border-radius: 12px;
+    background: white;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.05);
+  }
+  .guide h3, .checklist h3, .notice h3 {
+    margin-top: 0;
+    color: #2c3a8a;
+    border-bottom: 2px solid #eef2ff;
+    padding-bottom: 8px;
+  }
+  table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+  th, td {
+    padding: 10px 12px;
+    border: 1px solid #e3e6ef;
+    text-align: left;
+    font-size: 14px;
+  }
+  th { background: #eef2ff; color: #2c3a8a; }
+  ul.checklist-items { list-style: none; padding-left: 0; }
+  ul.checklist-items li {
+    padding: 8px 12px;
+    margin: 6px 0;
+    background: #fafbff;
+    border-radius: 6px;
+    border-left: 4px solid #6a82fb;
+  }
+  .notice { border-left: 6px solid #fc5c7d; }
+  .notice ul li { color: #6b6b6b; font-size: 14px; }
+
+  @media print {
+    body { background: white; padding: 0; }
+    .copy-btn { display: none; }
+    .card { break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+<header>
+  <h1>📚 인권프로젝트) 장애인 인권</h1>
+  <p>패들렛 업로드용 — 초등학생 눈높이 / 자극적 사례 제외 / 생활 속 차별 중심</p>
+</header>
+
+<!-- COLUMN 1 -->
+<section class="column">
+  <h2>🟦 컬럼 1 — 장애인 인권침해 사례 (생활 속 차별)</h2>
+
+  <div class="card">
+    <div class="card-header">
+      <span class="card-id">카드 1-1</span>
+      <button class="copy-btn" data-copy='국내사례1 — "장애인은 나가세요" 휠체어 사용자 쫓아낸 집주인&#10;https://www.youtube.com/watch?v=kEArz6AzShY&#10;휠체어를 탄다는 이유만으로 집주인이 세입자에게 나가라고 한 사건. 우리가 매일 살아가는 "집"에서도 장애를 이유로 차별이 일어나고 있다는 사실을 보여준다. (KBS 9시뉴스, 2023.09.25.)'>📋 카드 전체 복사</button>
+    </div>
+    <div class="card-title">국내사례1 — "장애인은 나가세요" 휠체어 사용자 쫓아낸 집주인</div>
+    <div class="card-row"><span class="card-label">URL</span><span class="card-value"><a href="https://www.youtube.com/watch?v=kEArz6AzShY" target="_blank">https://www.youtube.com/watch?v=kEArz6AzShY</a></span></div>
+    <div class="card-desc">휠체어를 탄다는 이유만으로 집주인이 세입자에게 나가라고 한 사건. 우리가 매일 살아가는 '집'에서도 장애를 이유로 차별이 일어나고 있다는 사실을 보여준다. (KBS 9시뉴스, 2023.09.25.)</div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <span class="card-id">카드 1-2</span>
+      <button class="copy-btn" data-copy='국내사례2 — 시각장애인 안내견을 못 들어오게 한 식당&#10;https://news.sbs.co.kr/news/endPage.do?news_id=N1005493661&#10;시각장애인의 "눈"이 되어주는 안내견은 법으로 식당·마트에 들어갈 수 있도록 보장된다. 그런데 "강아지가 다른 손님에게 피해를 줄 수 있다"는 이유로 출입을 막은 사건. 국가인권위원회는 "편견에 근거한 차별"이라고 판단했다.'>📋 카드 전체 복사</button>
+    </div>
+    <div class="card-title">국내사례2 — 시각장애인 안내견을 못 들어오게 한 식당</div>
+    <div class="card-row"><span class="card-label">URL</span><span class="card-value"><a href="https://news.sbs.co.kr/news/endPage.do?news_id=N1005493661" target="_blank">https://news.sbs.co.kr/news/endPage.do?news_id=N1005493661</a></span></div>
+    <div class="card-desc">시각장애인의 '눈'이 되어주는 안내견은 법으로 식당·마트에 들어갈 수 있도록 보장된다. 그런데 "강아지가 다른 손님에게 피해를 줄 수 있다"는 이유로 출입을 막은 사건. 국가인권위원회는 "편견에 근거한 차별"이라고 판단했다.</div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <span class="card-id">카드 1-3</span>
+      <button class="copy-btn" data-copy='국내사례3 — 시각장애인·휠체어 사용자가 못 쓰는 키오스크&#10;https://www.korea.kr/news/policyNewsView.do?newsId=148913234&#10;요즘 식당·카페·영화관에 늘어난 키오스크. 그런데 시각장애인은 화면을 볼 수 없고, 휠체어 사용자는 너무 높아서 손이 닿지 않는다. 조사 결과 시각장애인은 키오스크의 100%, 휠체어 사용자는 85%를 사용할 수 없었다. (대한민국 정책브리핑)'>📋 카드 전체 복사</button>
+    </div>
+    <div class="card-title">국내사례3 — 시각장애인·휠체어 사용자가 못 쓰는 키오스크</div>
+    <div class="card-row"><span class="card-label">URL</span><span class="card-value"><a href="https://www.korea.kr/news/policyNewsView.do?newsId=148913234" target="_blank">https://www.korea.kr/news/policyNewsView.do?newsId=148913234</a></span></div>
+    <div class="card-desc">요즘 식당·카페·영화관에 늘어난 키오스크. 그런데 시각장애인은 화면을 볼 수 없고, 휠체어 사용자는 너무 높아서 손이 닿지 않는다. 조사 결과 시각장애인은 키오스크의 100%, 휠체어 사용자는 85%를 사용할 수 없었다. (대한민국 정책브리핑)</div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <span class="card-id">카드 1-4</span>
+      <button class="copy-btn" data-copy='국내사례4 — 장애인이 지하철·버스를 못 타는 이유&#10;https://news.seoul.go.kr/traffic/archives/27794&#10;계단만 있는 지하철역, 휠체어가 못 타는 일반 버스. 2001년 오이도역 리프트 사고 이후 장애인들이 25년째 "이동할 권리"를 외치고 있다. 지금도 모든 지하철역에 엘리베이터가 다 설치된 것은 아니다. (서울특별시)'>📋 카드 전체 복사</button>
+    </div>
+    <div class="card-title">국내사례4 — 장애인이 지하철·버스를 못 타는 이유 (이동권)</div>
+    <div class="card-row"><span class="card-label">URL</span><span class="card-value"><a href="https://news.seoul.go.kr/traffic/archives/27794" target="_blank">https://news.seoul.go.kr/traffic/archives/27794</a></span></div>
+    <div class="card-desc">계단만 있는 지하철역, 휠체어가 못 타는 일반 버스. 2001년 오이도역 리프트 사고 이후 장애인들이 25년째 "이동할 권리"를 외치고 있다. 지금도 모든 지하철역에 엘리베이터가 다 설치된 것은 아니다. (서울특별시)</div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <span class="card-id">카드 1-5</span>
+      <button class="copy-btn" data-copy='해외사례1 — 영국 초등학교의 차별 방지 교육&#10;https://www.ngonews.kr/news/articleView.html?idxno=210075&#10;영국 초등학교에서 입학하자마자 가장 먼저 배우는 것은 "다른 사람을 차별하면 안 된다"는 것. 영국 「평등법(Equality Act 2010)」으로 차별 방지 교육을 의무화하고 있다. 우리나라와 비교해 어떤 점이 다른지 생각해 보자. (한국NGO신문)'>📋 카드 전체 복사</button>
+    </div>
+    <div class="card-title">해외사례1 — 영국 초등학교의 차별 방지 교육</div>
+    <div class="card-row"><span class="card-label">URL</span><span class="card-value"><a href="https://www.ngonews.kr/news/articleView.html?idxno=210075" target="_blank">https://www.ngonews.kr/news/articleView.html?idxno=210075</a></span></div>
+    <div class="card-desc">영국 초등학교에서 입학하자마자 가장 먼저 배우는 것은 "다른 사람을 차별하면 안 된다"는 것. 영국 「평등법(Equality Act 2010)」으로 차별 방지 교육을 의무화하고 있다. 우리나라와 비교해 어떤 점이 다른지 생각해 보자. (한국NGO신문)</div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <span class="card-id">카드 1-6</span>
+      <button class="copy-btn" data-copy='해외사례2 — 미국 장애 학생이 일반 학교에서 함께 공부하는 법&#10;https://ko.wikipedia.org/wiki/미국의_장애인_교육법&#10;미국에서는 「장애인 교육법(IDEA)」으로 장애가 있어도 일반 학교에서 무료로 교육받을 권리를 보장한다. 장애 학생의 60%가 하루 일과의 80% 이상을 일반 학급에서 통합교육으로 공부한다. (위키백과)'>📋 카드 전체 복사</button>
+    </div>
+    <div class="card-title">해외사례2 — 미국 장애 학생이 일반 학교에서 함께 공부하는 법</div>
+    <div class="card-row"><span class="card-label">URL</span><span class="card-value"><a href="https://ko.wikipedia.org/wiki/미국의_장애인_교육법" target="_blank">https://ko.wikipedia.org/wiki/미국의_장애인_교육법</a></span></div>
+    <div class="card-desc">미국에서는 「장애인 교육법(IDEA)」으로 장애가 있어도 일반 학교에서 무료로 교육받을 권리를 보장한다. 장애 학생의 60%가 하루 일과의 80% 이상을 일반 학급에서 통합교육으로 공부한다. (위키백과)</div>
+  </div>
+</section>
+
+<!-- COLUMN 2 -->
+<section class="column">
+  <h2>🟦 컬럼 2 — 세계인권선언 &amp; 헌법</h2>
+
+  <div class="card">
+    <div class="card-header">
+      <span class="card-id">카드 2-1</span>
+      <button class="copy-btn" data-copy='세계인권선언 (한국어 공식본)&#10;https://www.ohchr.org/en/human-rights/universal-declaration/translations/korean-hankuko&#10;유엔 인권최고대표사무소(OHCHR) 공식 한국어판. 30개 조문으로 모든 사람의 자유·평등·존엄을 선언한 인류 공동의 인권 헌장.'>📋 카드 전체 복사</button>
+    </div>
+    <div class="card-title">세계인권선언 (한국어 공식본)</div>
+    <div class="card-row"><span class="card-label">URL</span><span class="card-value"><a href="https://www.ohchr.org/en/human-rights/universal-declaration/translations/korean-hankuko" target="_blank">https://www.ohchr.org/en/human-rights/universal-declaration/translations/korean-hankuko</a></span></div>
+    <div class="card-desc">유엔 인권최고대표사무소(OHCHR) 공식 한국어판. 30개 조문으로 모든 사람의 자유·평등·존엄을 선언한 인류 공동의 인권 헌장.</div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <span class="card-id">카드 2-2</span>
+      <button class="copy-btn" data-copy='대한민국 헌법 제34조 — 장애인 보호 조항&#10;https://law.go.kr/법령/대한민국헌법/제34조&#10;헌법 제34조 제5항: "신체장애자 및 질병·노령 기타의 사유로 생활능력이 없는 국민은 법률이 정하는 바에 의하여 국가의 보호를 받는다." (국가법령정보센터)'>📋 카드 전체 복사</button>
+    </div>
+    <div class="card-title">대한민국 헌법 제34조 — 장애인 보호 조항</div>
+    <div class="card-row"><span class="card-label">URL</span><span class="card-value"><a href="https://law.go.kr/법령/대한민국헌법/제34조" target="_blank">https://law.go.kr/법령/대한민국헌법/제34조</a></span></div>
+    <div class="card-desc">헌법 제34조 제5항: "신체장애자 및 질병·노령 기타의 사유로 생활능력이 없는 국민은 법률이 정하는 바에 의하여 국가의 보호를 받는다." (국가법령정보센터)</div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <span class="card-id">카드 2-3</span>
+      <button class="copy-btn" data-copy='장애인차별금지 및 권리구제 등에 관한 법률&#10;https://www.law.go.kr/LSW/lsInfoP.do?lsId=010420&#10;2008년 시행. 장애를 이유로 한 모든 차별을 금지하고, 차별을 당했을 때 권리 구제를 받을 수 있도록 한 우리나라 대표 장애인 인권 법률.'>📋 카드 전체 복사</button>
+    </div>
+    <div class="card-title">장애인차별금지 및 권리구제 등에 관한 법률</div>
+    <div class="card-row"><span class="card-label">URL</span><span class="card-value"><a href="https://www.law.go.kr/LSW/lsInfoP.do?lsId=010420" target="_blank">https://www.law.go.kr/LSW/lsInfoP.do?lsId=010420</a></span></div>
+    <div class="card-desc">2008년 시행. 장애를 이유로 한 모든 차별을 금지하고, 차별을 당했을 때 권리 구제를 받을 수 있도록 한 우리나라 대표 장애인 인권 법률.</div>
+  </div>
+</section>
+
+<!-- COLUMN 3 -->
+<section class="column">
+  <h2>🟦 컬럼 3 — 장애 인권 행동 _ 인물</h2>
+
+  <div class="card">
+    <div class="card-header">
+      <span class="card-id">카드 3-1</span>
+      <button class="copy-btn" data-copy='헬렌 켈러 (Helen Keller, 1880~1968)&#10;https://ko.wikipedia.org/wiki/헬렌_켈러&#10;보지도, 듣지도, 말하지도 못하는 삼중 장애를 가졌지만, 설리번 선생님과 함께 공부해 작가·교육자가 되었다. 평생 시각장애인을 돕는 단체를 만들고, 여성·노동자의 권리도 함께 외친 인물.'>📋 카드 전체 복사</button>
+    </div>
+    <div class="card-title">헬렌 켈러 (Helen Keller, 1880~1968)</div>
+    <div class="card-row"><span class="card-label">URL</span><span class="card-value"><a href="https://ko.wikipedia.org/wiki/헬렌_켈러" target="_blank">https://ko.wikipedia.org/wiki/헬렌_켈러</a></span></div>
+    <div class="card-desc">보지도, 듣지도, 말하지도 못하는 삼중 장애를 가졌지만, 설리번 선생님과 함께 공부해 작가·교육자가 되었다. 평생 시각장애인을 돕는 단체를 만들고, 여성·노동자의 권리도 함께 외친 인물.</div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <span class="card-id">카드 3-2</span>
+      <button class="copy-btn" data-copy='박두성 (1888~1963) — 한글 점자 "훈맹정음" 만든 분&#10;https://ko.wikipedia.org/wiki/박두성&#10;1926년 한글 점자 「훈맹정음」을 만들어 시각장애인이 글을 읽고 쓸 수 있게 한 한국의 선구자. 어린이 인권의 방정환과 견줄 수 있는 인물.'>📋 카드 전체 복사</button>
+    </div>
+    <div class="card-title">박두성 (1888~1963) — 한글 점자 '훈맹정음' 만든 분</div>
+    <div class="card-row"><span class="card-label">URL</span><span class="card-value"><a href="https://ko.wikipedia.org/wiki/박두성" target="_blank">https://ko.wikipedia.org/wiki/박두성</a></span></div>
+    <div class="card-desc">1926년 한글 점자 「훈맹정음」을 만들어 시각장애인이 글을 읽고 쓸 수 있게 한 한국의 선구자. 어린이 인권의 방정환과 견줄 수 있는 인물.</div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <span class="card-id">카드 3-3</span>
+      <button class="copy-btn" data-copy='강영우 (1944~2012) — 시각장애를 딛고 백악관에 오른 한국인&#10;https://ko.wikipedia.org/wiki/강영우&#10;중학생 때 사고로 시력을 잃었지만 한국 장애인 최초로 미국 유학을 가 박사 학위를 받고, 미국 부시 대통령 시절 백악관 국가장애위원회 차관보까지 오른 인물.'>📋 카드 전체 복사</button>
+    </div>
+    <div class="card-title">강영우 (1944~2012) — 시각장애를 딛고 백악관에 오른 한국인</div>
+    <div class="card-row"><span class="card-label">URL</span><span class="card-value"><a href="https://ko.wikipedia.org/wiki/강영우" target="_blank">https://ko.wikipedia.org/wiki/강영우</a></span></div>
+    <div class="card-desc">중학생 때 사고로 시력을 잃었지만 한국 장애인 최초로 미국 유학을 가 박사 학위를 받고, 미국 부시 대통령 시절 백악관 국가장애위원회 차관보까지 오른 인물.</div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <span class="card-id">카드 3-4</span>
+      <button class="copy-btn" data-copy='스티븐 호킹 (Stephen Hawking, 1942~2018)&#10;https://ko.wikipedia.org/wiki/스티븐_호킹&#10;21살 때 루게릭병에 걸려 휠체어와 음성합성기에 의지해야 했지만, 우주의 비밀을 밝힌 세계적 과학자. "장애는 한계가 아니다"를 몸소 보여 준 인물.'>📋 카드 전체 복사</button>
+    </div>
+    <div class="card-title">스티븐 호킹 (Stephen Hawking, 1942~2018)</div>
+    <div class="card-row"><span class="card-label">URL</span><span class="card-value"><a href="https://ko.wikipedia.org/wiki/스티븐_호킹" target="_blank">https://ko.wikipedia.org/wiki/스티븐_호킹</a></span></div>
+    <div class="card-desc">21살 때 루게릭병에 걸려 휠체어와 음성합성기에 의지해야 했지만, 우주의 비밀을 밝힌 세계적 과학자. "장애는 한계가 아니다"를 몸소 보여 준 인물.</div>
+  </div>
+</section>
+
+<!-- COLUMN 4 -->
+<section class="column">
+  <h2>🟦 컬럼 4 — 장애 인권 행동 _ 단체</h2>
+
+  <div class="card">
+    <div class="card-header">
+      <span class="card-id">카드 4-1</span>
+      <button class="copy-btn" data-copy='한국장애인개발원 (KODDI)&#10;https://www.koddi.or.kr/&#10;보건복지부 산하 장애인 정책 전문 기관. 장애인 일자리 개발, 「장애물 없는 생활환경(BF)」 조성, 장애 인식 개선 교육 등 다양한 사업을 한다.'>📋 카드 전체 복사</button>
+    </div>
+    <div class="card-title">한국장애인개발원 (KODDI)</div>
+    <div class="card-row"><span class="card-label">URL</span><span class="card-value"><a href="https://www.koddi.or.kr/" target="_blank">https://www.koddi.or.kr/</a></span></div>
+    <div class="card-desc">보건복지부 산하 장애인 정책 전문 기관. 장애인 일자리 개발, 「장애물 없는 생활환경(BF)」 조성, 장애 인식 개선 교육 등 다양한 사업을 한다.</div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <span class="card-id">카드 4-2</span>
+      <button class="copy-btn" data-copy='한국장애인고용공단 (KEAD)&#10;https://www.kead.or.kr/&#10;1990년 설립. 장애인이 직업을 통해 안정된 생활과 사회참여를 할 수 있도록 돕는 기관. 매년 「장애인 기능경기대회」를 연다.'>📋 카드 전체 복사</button>
+    </div>
+    <div class="card-title">한국장애인고용공단 (KEAD)</div>
+    <div class="card-row"><span class="card-label">URL</span><span class="card-value"><a href="https://www.kead.or.kr/" target="_blank">https://www.kead.or.kr/</a></span></div>
+    <div class="card-desc">1990년 설립. 장애인이 직업을 통해 안정된 생활과 사회참여를 할 수 있도록 돕는 기관. 매년 「장애인 기능경기대회」를 연다.</div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <span class="card-id">카드 4-3</span>
+      <button class="copy-btn" data-copy='한국장애인단체총연맹 (KODAF)&#10;https://kofdo.kr/&#10;1996년 설립. 장애인 권익 증진과 인권 옹호를 위한 연합 단체. 1999년 「한국장애인인권상」을 만들어 매년 시상한다.'>📋 카드 전체 복사</button>
+    </div>
+    <div class="card-title">한국장애인단체총연맹 (KODAF)</div>
+    <div class="card-row"><span class="card-label">URL</span><span class="card-value"><a href="https://kofdo.kr/" target="_blank">https://kofdo.kr/</a></span></div>
+    <div class="card-desc">1996년 설립. 장애인 권익 증진과 인권 옹호를 위한 연합 단체. 1999년 「한국장애인인권상」을 만들어 매년 시상한다.</div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <span class="card-id">카드 4-4</span>
+      <button class="copy-btn" data-copy='국가인권위원회 — 장애 차별 진정 접수 기관&#10;https://www.humanrights.go.kr/&#10;국가기관. 장애를 이유로 한 차별과 인권 침해를 당했을 때 누구나 진정을 넣을 수 있고, 조사·구제 권고를 받을 수 있다.'>📋 카드 전체 복사</button>
+    </div>
+    <div class="card-title">국가인권위원회 — 장애 차별 진정 접수 기관</div>
+    <div class="card-row"><span class="card-label">URL</span><span class="card-value"><a href="https://www.humanrights.go.kr/" target="_blank">https://www.humanrights.go.kr/</a></span></div>
+    <div class="card-desc">국가기관. 장애를 이유로 한 차별과 인권 침해를 당했을 때 누구나 진정을 넣을 수 있고, 조사·구제 권고를 받을 수 있다.</div>
+  </div>
+</section>
+
+<!-- COLUMN 5 -->
+<section class="column">
+  <h2>🟦 컬럼 5 — 추가 영상 자료</h2>
+
+  <div class="card">
+    <div class="card-header">
+      <span class="card-id">카드 5-1</span>
+      <button class="copy-btn" data-copy='[지식채널e] 모든사람 — 세계인권선언 30조 이야기&#10;https://www.youtube.com/watch?v=W_LezqJgc24&#10;EBS 지식채널e. 세계인권선언이 왜 만들어졌는지, 30개 조문이 어떻게 인간 존엄을 지키는지 5분 안에 알 수 있는 영상.'>📋 카드 전체 복사</button>
+    </div>
+    <div class="card-title">[지식채널e] 모든사람 — 세계인권선언 30조 이야기</div>
+    <div class="card-row"><span class="card-label">URL</span><span class="card-value"><a href="https://www.youtube.com/watch?v=W_LezqJgc24" target="_blank">https://www.youtube.com/watch?v=W_LezqJgc24</a></span></div>
+    <div class="card-desc">EBS 지식채널e. 세계인권선언이 왜 만들어졌는지, 30개 조문이 어떻게 인간 존엄을 지키는지 5분 안에 알 수 있는 영상.</div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <span class="card-id">카드 5-2</span>
+      <button class="copy-btn" data-copy='한국장애인개발원 공식 유튜브 — 장애 인식 개선 영상 모음&#10;https://www.youtube.com/@koddiwithyou&#10;공식 기관에서 만든 장애 인식 개선 영상 모음. 학생들이 보고서를 쓸 때 장애에 대한 올바른 정보를 얻을 수 있는 신뢰할 수 있는 자료.'>📋 카드 전체 복사</button>
+    </div>
+    <div class="card-title">한국장애인개발원 공식 유튜브 — 장애 인식 개선 영상 모음</div>
+    <div class="card-row"><span class="card-label">URL</span><span class="card-value"><a href="https://www.youtube.com/@koddiwithyou" target="_blank">https://www.youtube.com/@koddiwithyou</a></span></div>
+    <div class="card-desc">공식 기관에서 만든 장애 인식 개선 영상 모음. 학생들이 보고서를 쓸 때 장애에 대한 올바른 정보를 얻을 수 있는 신뢰할 수 있는 자료.</div>
+  </div>
+</section>
+
+<!-- 보고서 가이드 -->
+<section class="guide">
+  <h3>📝 학생 보고서 작성 가이드</h3>
+  <table>
+    <thead>
+      <tr><th>학습지 문항</th><th>활용할 컬럼</th><th>작성 포인트</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>1. 인권침해 사례 조사 (국내·해외)</td><td>컬럼 1</td><td>국내(예: 안내견 거부, 키오스크) + 해외(예: 영국 차별 방지 교육) 각 1개씩 정리</td></tr>
+      <tr><td>2. 세계인권선언 몇 조 침해?</td><td>컬럼 1 + 컬럼 2</td><td>제1조(존엄·평등), 제2조(차별금지), 제7조(법 앞의 평등), 제13조(이동의 자유), 제26조(교육권)</td></tr>
+      <tr><td>3. 인권 보호 인물·단체 소개</td><td>컬럼 3 + 컬럼 4</td><td>인물 1명(예: 헬렌 켈러, 강영우) + 단체 1곳(예: 한국장애인개발원) 선택</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- 체크리스트 -->
+<section class="checklist">
+  <h3>✅ 패들렛 업로드 체크리스트</h3>
+  <ul class="checklist-items">
+    <li>컬럼 1 — 카드 6개 (국내4 + 해외2) ※ 일상 속 차별 위주</li>
+    <li>컬럼 2 — 카드 3개 (세계인권선언 + 헌법34조 + 장애인차별금지법)</li>
+    <li>컬럼 3 — 카드 4개 (헬렌 켈러 + 박두성 + 강영우 + 스티븐 호킹)</li>
+    <li>컬럼 4 — 카드 4개 (장애인개발원 + 고용공단 + 총연맹 + 인권위)</li>
+    <li>컬럼 5 — 카드 2개 (지식채널e + 장애인개발원 채널)</li>
+    <li><strong>총 19개 카드</strong></li>
+  </ul>
+</section>
+
+<!-- 안내 -->
+<section class="notice">
+  <h3>💡 자극적 사례 제외 안내</h3>
+  <p>다음 사건은 초등학생에게 부적절하다고 판단해 <strong>제외</strong>했습니다:</p>
+  <ul>
+    <li>광주 인화학교 사건(성폭력)</li>
+    <li>미국 윌로우브룩 사건(학대)</li>
+    <li>일본 사가미하라 사건(살인)</li>
+    <li>대구 희망원 사건(사망)</li>
+    <li>신안 염전노예 사건(강제노동)</li>
+  </ul>
+  <p>대신 학생들이 일상에서 직접 마주칠 수 있는 <strong>생활 속 차별 사례</strong>(안내견·키오스크·이동권·집·학교) 중심으로 구성했습니다.</p>
+</section>
+
+</div>
+
+<script>
+document.querySelectorAll('.copy-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const text = btn.getAttribute('data-copy').replace(/&#10;/g, '\n');
+    navigator.clipboard.writeText(text).then(() => {
+      const original = btn.textContent;
+      btn.textContent = '✅ 복사됨!';
+      btn.classList.add('copied');
+      setTimeout(() => {
+        btn.textContent = original;
+        btn.classList.remove('copied');
+      }, 1500);
+    });
+  });
+});
+</script>
+</body>
+</html>
